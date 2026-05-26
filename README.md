@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 💰 Personal Expense Tracker with Reports
 
 A full-stack personal finance management web application built with **React + Flask + SQLite**.
@@ -142,3 +143,6 @@ budgets(id, user_id, category, limit_amount, period, month, year)
 On first registration, 14 default categories are automatically created:
 - **Expense:** Food & Dining, Transportation, Shopping, Entertainment, Healthcare, Utilities, Rent & Housing, Education, Others
 - **Income:** Salary, Freelance, Business, Investments, Other Income
+=======
+# Expense_tarcker
+>>>>>>> 7f31aea56ba23bd3d68981bf35c478cedfb029e3
